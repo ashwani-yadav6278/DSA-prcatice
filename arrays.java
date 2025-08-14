@@ -170,7 +170,7 @@ public class arrays {
     }
 
 
-    public static void merge1(int arr1[], int arr2[]){
+    public static void merge(int arr1[], int arr2[]){
         int n=arr1.length;
         int m=arr2.length;
         int left=n-1;
@@ -197,8 +197,11 @@ public class arrays {
         }
         
     }
-    public void merge(int[] nums1, int m, int[] nums2, int n) {
-       
+
+
+    public static void mergeSortedArray(int[] nums1,  int[] nums2) {
+       int m=nums1.length;
+       int n=nums2.length;
         int left =m-1; int right=n-1;
         int k=n+m-1;
         while(left>=0 && right>=0){
@@ -224,8 +227,8 @@ public class arrays {
         }
        
     }
-    public static void printarr(int arr[],int n,int m){
-        for(int i=0;i<n+m-1;i++){
+    public static void printarr(int arr[]){
+        for(int i=0;i<arr.length;i++){
             System.out.print(arr[i]+" ");
         }
     }
@@ -234,6 +237,7 @@ public class arrays {
         int [] arr={25,30,35,40,12,25,40,28};
         int []nums1={1,3,5,7};
         int []nums2={0,2,4,6,8,9};
+       
         // int n=arr.length;
         int k=3;
         // int reversed[]=new int [n];
@@ -257,7 +261,7 @@ public class arrays {
         // printarr(arr);
         // sort(arr);
         // largest(arr);
-        merge(nums1, nums2);
+        mergeSortedArray(nums1, nums2);
     }
     
 }
